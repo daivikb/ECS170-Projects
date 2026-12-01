@@ -1,0 +1,24 @@
+test_balanced_splits_are_disjoint_complete_and_reproducible (test_stage5.Stage5Tests.test_balanced_splits_are_disjoint_complete_and_reproducible) ... ok
+test_both_depths_have_gradients_and_eval_is_deterministic (test_stage5.Stage5Tests.test_both_depths_have_gradients_and_eval_is_deterministic) ... ok
+test_checkpoint_reload_preserves_predictions_and_embeddings (test_stage5.Stage5Tests.test_checkpoint_reload_preserves_predictions_and_embeddings) ... ok
+test_early_stopping_restores_first_minimum_on_plateau (test_stage5.Stage5Tests.test_early_stopping_restores_first_minimum_on_plateau) ... [transformers] Disabling PyTorch because PyTorch >= 2.4 is required but found 2.2.2
+[transformers] PyTorch was not found. Models won't be available and only tokenizers, configuration and file/data utilities can be used.
+ok
+test_graph_layer_matches_dense_formula_and_gradient (test_stage5.Stage5Tests.test_graph_layer_matches_dense_formula_and_gradient) ... ok
+test_loader_maps_string_ids_and_keeps_zero_features_finite (test_stage5.Stage5Tests.test_loader_maps_string_ids_and_keeps_zero_features_finite) ... ok
+test_loader_rejects_duplicate_node_ids (test_stage5.Stage5Tests.test_loader_rejects_duplicate_node_ids) ... ok
+test_loader_rejects_malformed_and_nonfinite_features (test_stage5.Stage5Tests.test_loader_rejects_malformed_and_nonfinite_features) ... ok
+test_loader_rejects_unknown_link_endpoints (test_stage5.Stage5Tests.test_loader_rejects_unknown_link_endpoints) ... ok
+test_masked_loss_ignores_other_logits (test_stage5.Stage5Tests.test_masked_loss_ignores_other_logits) ... ok
+test_metrics_match_hand_calculated_confusion_matrix (test_stage5.Stage5Tests.test_metrics_match_hand_calculated_confusion_matrix) ... ok
+test_node_permutation_preserves_graph_predictions (test_stage5.Stage5Tests.test_node_permutation_preserves_graph_predictions) ... ok
+test_normalization_deduplicates_edges_and_self_loops (test_stage5.Stage5Tests.test_normalization_deduplicates_edges_and_self_loops) ... ok
+test_resume_rejects_changed_data_settings_source_or_splits (test_stage5.Stage5Tests.test_resume_rejects_changed_data_settings_source_or_splits) ... ok
+test_selected_weights_reproduce_minimum_validation_loss (test_stage5.Stage5Tests.test_selected_weights_reproduce_minimum_validation_loss) ... ok
+test_test_labels_do_not_change_training_or_selection (test_stage5.Stage5Tests.test_test_labels_do_not_change_training_or_selection) ... ok
+test_unlabeled_labels_do_not_change_training (test_stage5.Stage5Tests.test_unlabeled_labels_do_not_change_training) ... ok
+
+----------------------------------------------------------------------
+Ran 17 tests in 3.954s
+
+OK

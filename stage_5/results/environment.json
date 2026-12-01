@@ -1,0 +1,12 @@
+{
+  "python": "3.12.10",
+  "platform": "macOS-15.2-x86_64-i386-64bit",
+  "torch": "2.2.2",
+  "numpy": "1.26.4",
+  "scipy": "1.13.1",
+  "sklearn": "1.5.2",
+  "matplotlib": "3.10.9",
+  "device": "cpu",
+  "threads": 4,
+  "source_sha256": "75300987329f268175897ab3c8c0ef0c047942e3a49eadea137848d7b689cbf4"
+}

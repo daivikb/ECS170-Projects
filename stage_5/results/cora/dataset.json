@@ -1,0 +1,78 @@
+{
+  "dataset": "cora",
+  "nodes": 2708,
+  "features": 1433,
+  "classes": [
+    "Case_Based",
+    "Genetic_Algorithms",
+    "Neural_Networks",
+    "Probabilistic_Methods",
+    "Reinforcement_Learning",
+    "Rule_Learning",
+    "Theory"
+  ],
+  "class_counts": [
+    298,
+    418,
+    818,
+    426,
+    217,
+    180,
+    351
+  ],
+  "raw_links": 5429,
+  "zero_feature_nodes": 0,
+  "undirected_edges": 5278,
+  "isolated_nodes": 0,
+  "raw_self_loops": 0,
+  "files_sha256": {
+    "node": "b8ebed0fd45e53995abafd1b70cf6a9fcc8f86abc5826d69b97fe6ca46e9c8ee",
+    "link": "ec1a372391b7f0f60a6aff0084e8abd8f19f0faa7e1f2441a41c492042d5945e"
+  },
+  "preprocessing": "row-normalized features; binary undirected adjacency; single self-loops; symmetric degree normalization",
+  "split_seed": 170,
+  "split_counts": {
+    "train": 140,
+    "validation": 300,
+    "test": 1050,
+    "unlabeled": 1218
+  },
+  "split_class_counts": {
+    "train": [
+      20,
+      20,
+      20,
+      20,
+      20,
+      20,
+      20
+    ],
+    "validation": [
+      21,
+      49,
+      135,
+      56,
+      9,
+      1,
+      29
+    ],
+    "test": [
+      150,
+      150,
+      150,
+      150,
+      150,
+      150,
+      150
+    ],
+    "unlabeled": [
+      107,
+      199,
+      513,
+      200,
+      38,
+      9,
+      152
+    ]
+  }
+}

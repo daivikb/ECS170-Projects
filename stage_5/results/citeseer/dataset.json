@@ -1,0 +1,72 @@
+{
+  "dataset": "citeseer",
+  "nodes": 3312,
+  "features": 3703,
+  "classes": [
+    "AI",
+    "Agents",
+    "DB",
+    "HCI",
+    "IR",
+    "ML"
+  ],
+  "class_counts": [
+    249,
+    596,
+    701,
+    508,
+    668,
+    590
+  ],
+  "raw_links": 4715,
+  "zero_feature_nodes": 0,
+  "undirected_edges": 4536,
+  "isolated_nodes": 48,
+  "raw_self_loops": 124,
+  "files_sha256": {
+    "node": "0c5dec749ff43f317e9df992bd1a1ee2106d64251ee2337eb5f78971bf9e9898",
+    "link": "c6069e44df3fbd67ffabe4aa0af8d9e3d6c371af01c8663d9a91680a5e9119b9"
+  },
+  "preprocessing": "row-normalized features; binary undirected adjacency; single self-loops; symmetric degree normalization",
+  "split_seed": 170,
+  "split_counts": {
+    "train": 120,
+    "validation": 300,
+    "test": 1200,
+    "unlabeled": 1692
+  },
+  "split_class_counts": {
+    "train": [
+      20,
+      20,
+      20,
+      20,
+      20,
+      20
+    ],
+    "validation": [
+      6,
+      57,
+      71,
+      38,
+      61,
+      67
+    ],
+    "test": [
+      200,
+      200,
+      200,
+      200,
+      200,
+      200
+    ],
+    "unlabeled": [
+      23,
+      319,
+      410,
+      250,
+      387,
+      303
+    ]
+  }
+}

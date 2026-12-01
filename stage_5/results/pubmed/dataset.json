@@ -1,0 +1,54 @@
+{
+  "dataset": "pubmed",
+  "nodes": 19717,
+  "features": 500,
+  "classes": [
+    "0",
+    "1",
+    "2"
+  ],
+  "class_counts": [
+    4103,
+    7739,
+    7875
+  ],
+  "raw_links": 44324,
+  "zero_feature_nodes": 0,
+  "undirected_edges": 44324,
+  "isolated_nodes": 0,
+  "raw_self_loops": 0,
+  "files_sha256": {
+    "node": "971f5ca73b7c1b514856fc770f66d4af884edfa5ec1c157acdc1cee19ab9f8f1",
+    "link": "bc562730d6a8f0ac852a99477554874c7cb9debe5ff7045c8a88ce93cc0d447f"
+  },
+  "preprocessing": "row-normalized features; binary undirected adjacency; single self-loops; symmetric degree normalization",
+  "split_seed": 170,
+  "split_counts": {
+    "train": 60,
+    "validation": 300,
+    "test": 600,
+    "unlabeled": 18757
+  },
+  "split_class_counts": {
+    "train": [
+      20,
+      20,
+      20
+    ],
+    "validation": [
+      56,
+      116,
+      128
+    ],
+    "test": [
+      200,
+      200,
+      200
+    ],
+    "unlabeled": [
+      3827,
+      7403,
+      7527
+    ]
+  }
+}

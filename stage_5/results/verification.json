@@ -1,0 +1,395 @@
+{
+  "status": "passed",
+  "source_sha256": "75300987329f268175897ab3c8c0ef0c047942e3a49eadea137848d7b689cbf4",
+  "runs": 18,
+  "test_predictions_verified": 17100,
+  "node_embeddings_verified": 154422,
+  "datasets": {
+    "cora": {
+      "dataset": "cora",
+      "nodes": 2708,
+      "features": 1433,
+      "classes": [
+        "Case_Based",
+        "Genetic_Algorithms",
+        "Neural_Networks",
+        "Probabilistic_Methods",
+        "Reinforcement_Learning",
+        "Rule_Learning",
+        "Theory"
+      ],
+      "class_counts": [
+        298,
+        418,
+        818,
+        426,
+        217,
+        180,
+        351
+      ],
+      "raw_links": 5429,
+      "zero_feature_nodes": 0,
+      "undirected_edges": 5278,
+      "isolated_nodes": 0,
+      "raw_self_loops": 0,
+      "files_sha256": {
+        "node": "b8ebed0fd45e53995abafd1b70cf6a9fcc8f86abc5826d69b97fe6ca46e9c8ee",
+        "link": "ec1a372391b7f0f60a6aff0084e8abd8f19f0faa7e1f2441a41c492042d5945e"
+      },
+      "preprocessing": "row-normalized features; binary undirected adjacency; single self-loops; symmetric degree normalization",
+      "split_seed": 170,
+      "split_counts": {
+        "train": 140,
+        "validation": 300,
+        "test": 1050,
+        "unlabeled": 1218
+      },
+      "split_class_counts": {
+        "train": [
+          20,
+          20,
+          20,
+          20,
+          20,
+          20,
+          20
+        ],
+        "validation": [
+          21,
+          49,
+          135,
+          56,
+          9,
+          1,
+          29
+        ],
+        "test": [
+          150,
+          150,
+          150,
+          150,
+          150,
+          150,
+          150
+        ],
+        "unlabeled": [
+          107,
+          199,
+          513,
+          200,
+          38,
+          9,
+          152
+        ]
+      }
+    },
+    "citeseer": {
+      "dataset": "citeseer",
+      "nodes": 3312,
+      "features": 3703,
+      "classes": [
+        "AI",
+        "Agents",
+        "DB",
+        "HCI",
+        "IR",
+        "ML"
+      ],
+      "class_counts": [
+        249,
+        596,
+        701,
+        508,
+        668,
+        590
+      ],
+      "raw_links": 4715,
+      "zero_feature_nodes": 0,
+      "undirected_edges": 4536,
+      "isolated_nodes": 48,
+      "raw_self_loops": 124,
+      "files_sha256": {
+        "node": "0c5dec749ff43f317e9df992bd1a1ee2106d64251ee2337eb5f78971bf9e9898",
+        "link": "c6069e44df3fbd67ffabe4aa0af8d9e3d6c371af01c8663d9a91680a5e9119b9"
+      },
+      "preprocessing": "row-normalized features; binary undirected adjacency; single self-loops; symmetric degree normalization",
+      "split_seed": 170,
+      "split_counts": {
+        "train": 120,
+        "validation": 300,
+        "test": 1200,
+        "unlabeled": 1692
+      },
+      "split_class_counts": {
+        "train": [
+          20,
+          20,
+          20,
+          20,
+          20,
+          20
+        ],
+        "validation": [
+          6,
+          57,
+          71,
+          38,
+          61,
+          67
+        ],
+        "test": [
+          200,
+          200,
+          200,
+          200,
+          200,
+          200
+        ],
+        "unlabeled": [
+          23,
+          319,
+          410,
+          250,
+          387,
+          303
+        ]
+      }
+    },
+    "pubmed": {
+      "dataset": "pubmed",
+      "nodes": 19717,
+      "features": 500,
+      "classes": [
+        "0",
+        "1",
+        "2"
+      ],
+      "class_counts": [
+        4103,
+        7739,
+        7875
+      ],
+      "raw_links": 44324,
+      "zero_feature_nodes": 0,
+      "undirected_edges": 44324,
+      "isolated_nodes": 0,
+      "raw_self_loops": 0,
+      "files_sha256": {
+        "node": "971f5ca73b7c1b514856fc770f66d4af884edfa5ec1c157acdc1cee19ab9f8f1",
+        "link": "bc562730d6a8f0ac852a99477554874c7cb9debe5ff7045c8a88ce93cc0d447f"
+      },
+      "preprocessing": "row-normalized features; binary undirected adjacency; single self-loops; symmetric degree normalization",
+      "split_seed": 170,
+      "split_counts": {
+        "train": 60,
+        "validation": 300,
+        "test": 600,
+        "unlabeled": 18757
+      },
+      "split_class_counts": {
+        "train": [
+          20,
+          20,
+          20
+        ],
+        "validation": [
+          56,
+          116,
+          128
+        ],
+        "test": [
+          200,
+          200,
+          200
+        ],
+        "unlabeled": [
+          3827,
+          7403,
+          7527
+        ]
+      }
+    }
+  },
+  "checkpoints": {
+    "results/cora/baseline/seed_42/model.pt": {
+      "sha256": "66fa6b4adc82f65f9aefca8a256d697e867d8d76b664987f353dfffdea70f00d",
+      "training_source_sha256": "75300987329f268175897ab3c8c0ef0c047942e3a49eadea137848d7b689cbf4",
+      "test_nodes": 1050,
+      "embeddings": [
+        2708,
+        16
+      ],
+      "best_epoch": 190
+    },
+    "results/cora/baseline/seed_43/model.pt": {
+      "sha256": "1d25ff8a433b47261a4dec4cf03b6c41eee91fea01939d3d64b13057cf70345f",
+      "training_source_sha256": "75300987329f268175897ab3c8c0ef0c047942e3a49eadea137848d7b689cbf4",
+      "test_nodes": 1050,
+      "embeddings": [
+        2708,
+        16
+      ],
+      "best_epoch": 194
+    },
+    "results/cora/baseline/seed_44/model.pt": {
+      "sha256": "1a095c66eb34d370e350dda5ca89f50dbdf93cfed58df0a3f8da80b59477bd88",
+      "training_source_sha256": "75300987329f268175897ab3c8c0ef0c047942e3a49eadea137848d7b689cbf4",
+      "test_nodes": 1050,
+      "embeddings": [
+        2708,
+        16
+      ],
+      "best_epoch": 180
+    },
+    "results/cora/deep/seed_42/model.pt": {
+      "sha256": "ac19973ed1ac21549c01433e0c0e9d48bd798862b1f144d1d50230ca4f4d2c3a",
+      "training_source_sha256": "75300987329f268175897ab3c8c0ef0c047942e3a49eadea137848d7b689cbf4",
+      "test_nodes": 1050,
+      "embeddings": [
+        2708,
+        16
+      ],
+      "best_epoch": 82
+    },
+    "results/cora/deep/seed_43/model.pt": {
+      "sha256": "51a5b78769eb0d70fb18956d9798e66c1a0ca1a136b589b89ba15de6b3ecd964",
+      "training_source_sha256": "75300987329f268175897ab3c8c0ef0c047942e3a49eadea137848d7b689cbf4",
+      "test_nodes": 1050,
+      "embeddings": [
+        2708,
+        16
+      ],
+      "best_epoch": 192
+    },
+    "results/cora/deep/seed_44/model.pt": {
+      "sha256": "97c071d3b3814d3c0413c328a11081b111f67536232cacb0029e59d5ca5e1238",
+      "training_source_sha256": "75300987329f268175897ab3c8c0ef0c047942e3a49eadea137848d7b689cbf4",
+      "test_nodes": 1050,
+      "embeddings": [
+        2708,
+        16
+      ],
+      "best_epoch": 166
+    },
+    "results/citeseer/baseline/seed_42/model.pt": {
+      "sha256": "cf675ed330e346cb707f2ea423c6a727634220ff0a3efe88c440ff8b6aa5a593",
+      "training_source_sha256": "75300987329f268175897ab3c8c0ef0c047942e3a49eadea137848d7b689cbf4",
+      "test_nodes": 1200,
+      "embeddings": [
+        3312,
+        16
+      ],
+      "best_epoch": 200
+    },
+    "results/citeseer/baseline/seed_43/model.pt": {
+      "sha256": "2025f7a93561a368bab73b2caf3e0b6511c2f4e46441e27f76155b0cb8172481",
+      "training_source_sha256": "75300987329f268175897ab3c8c0ef0c047942e3a49eadea137848d7b689cbf4",
+      "test_nodes": 1200,
+      "embeddings": [
+        3312,
+        16
+      ],
+      "best_epoch": 195
+    },
+    "results/citeseer/baseline/seed_44/model.pt": {
+      "sha256": "2baafc05d5259fde06878a81fec7d598cc9de2bd5d34eeb33f9df6d4389ad245",
+      "training_source_sha256": "75300987329f268175897ab3c8c0ef0c047942e3a49eadea137848d7b689cbf4",
+      "test_nodes": 1200,
+      "embeddings": [
+        3312,
+        16
+      ],
+      "best_epoch": 200
+    },
+    "results/citeseer/deep/seed_42/model.pt": {
+      "sha256": "f849cb3a9503a8f3f6e0832303e2345448492ab94622fef7749e81aa45d0040b",
+      "training_source_sha256": "75300987329f268175897ab3c8c0ef0c047942e3a49eadea137848d7b689cbf4",
+      "test_nodes": 1200,
+      "embeddings": [
+        3312,
+        16
+      ],
+      "best_epoch": 110
+    },
+    "results/citeseer/deep/seed_43/model.pt": {
+      "sha256": "9352e34ef5d72cf134d4f82f28079c911fe5e9c3d2c253ee88b61525ae1d03e1",
+      "training_source_sha256": "75300987329f268175897ab3c8c0ef0c047942e3a49eadea137848d7b689cbf4",
+      "test_nodes": 1200,
+      "embeddings": [
+        3312,
+        16
+      ],
+      "best_epoch": 124
+    },
+    "results/citeseer/deep/seed_44/model.pt": {
+      "sha256": "b0192679f7939cff2201e5fed69d23b5a1442a7448e4911af9fc2d7e26cf9ee5",
+      "training_source_sha256": "75300987329f268175897ab3c8c0ef0c047942e3a49eadea137848d7b689cbf4",
+      "test_nodes": 1200,
+      "embeddings": [
+        3312,
+        16
+      ],
+      "best_epoch": 134
+    },
+    "results/pubmed/baseline/seed_42/model.pt": {
+      "sha256": "3fad2c29bdcfd649c05daec20d421702304d81d6f7c971728c6f3a82edb0a05a",
+      "training_source_sha256": "75300987329f268175897ab3c8c0ef0c047942e3a49eadea137848d7b689cbf4",
+      "test_nodes": 600,
+      "embeddings": [
+        19717,
+        16
+      ],
+      "best_epoch": 182
+    },
+    "results/pubmed/baseline/seed_43/model.pt": {
+      "sha256": "dbc4235b244f9cb8a7c148893da73122ce4deaa5c799a9d3768b9f3ad0810e72",
+      "training_source_sha256": "75300987329f268175897ab3c8c0ef0c047942e3a49eadea137848d7b689cbf4",
+      "test_nodes": 600,
+      "embeddings": [
+        19717,
+        16
+      ],
+      "best_epoch": 173
+    },
+    "results/pubmed/baseline/seed_44/model.pt": {
+      "sha256": "963508b221c468fd1948b233bc9588411aba6b7d363887d880c98962b265d4c7",
+      "training_source_sha256": "75300987329f268175897ab3c8c0ef0c047942e3a49eadea137848d7b689cbf4",
+      "test_nodes": 600,
+      "embeddings": [
+        19717,
+        16
+      ],
+      "best_epoch": 190
+    },
+    "results/pubmed/deep/seed_42/model.pt": {
+      "sha256": "52bd1c426fb8ee9e49028a1dcae6caf4e0e1613d342a641ecf90fe5cd2d6109d",
+      "training_source_sha256": "75300987329f268175897ab3c8c0ef0c047942e3a49eadea137848d7b689cbf4",
+      "test_nodes": 600,
+      "embeddings": [
+        19717,
+        16
+      ],
+      "best_epoch": 68
+    },
+    "results/pubmed/deep/seed_43/model.pt": {
+      "sha256": "3603e608028ba002b1af0b8859472f5eebfaf90421aa028ab9dbb848d11082d8",
+      "training_source_sha256": "75300987329f268175897ab3c8c0ef0c047942e3a49eadea137848d7b689cbf4",
+      "test_nodes": 600,
+      "embeddings": [
+        19717,
+        16
+      ],
+      "best_epoch": 47
+    },
+    "results/pubmed/deep/seed_44/model.pt": {
+      "sha256": "a2d3d8bfe5c6acb86aa83737e851eac2ca1e23ea414615f92a77b7ec7875e0fe",
+      "training_source_sha256": "75300987329f268175897ab3c8c0ef0c047942e3a49eadea137848d7b689cbf4",
+      "test_nodes": 600,
+      "embeddings": [
+        19717,
+        16
+      ],
+      "best_epoch": 50
+    }
+  }
+}

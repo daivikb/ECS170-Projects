@@ -1,0 +1,76 @@
+{
+  "status": "passed",
+  "source_sha256": "75300987329f268175897ab3c8c0ef0c047942e3a49eadea137848d7b689cbf4",
+  "checks": [
+    {
+      "name": "Pinned dependencies",
+      "status": "passed",
+      "detail": "All five installed package versions match requirements.txt."
+    },
+    {
+      "name": "Help and arbitrary working directory",
+      "status": "passed",
+      "detail": "CLI help executes outside the source directory."
+    },
+    {
+      "name": "Data-free complete plotting",
+      "status": "passed",
+      "detail": "All 15 figures and six summary CSVs reproduce byte-for-byte without raw data."
+    },
+    {
+      "name": "Subset plotting",
+      "status": "passed",
+      "detail": "A single dataset, depth variant, and seed plot successfully."
+    },
+    {
+      "name": "Overwrite protection",
+      "status": "passed",
+      "detail": "Default training refuses to replace the delivered checkpoints."
+    },
+    {
+      "name": "Invalid command rejection",
+      "status": "passed",
+      "detail": "Zero budgets/threads, negative seeds, duplicates, and conflicting modes fail clearly."
+    },
+    {
+      "name": "Unavailable CUDA handling",
+      "status": "passed",
+      "detail": "Unsupported hardware is rejected explicitly; GPU execution remains untested."
+    },
+    {
+      "name": "Fresh six-combination training",
+      "status": "passed",
+      "detail": "Both depths train, evaluate, save, and plot on Cora/Citeseer/Pubmed with custom split/seed/thread settings."
+    },
+    {
+      "name": "Six checkpoint CLI evaluations",
+      "status": "passed",
+      "detail": "Fresh saved-model evaluations reproduce every printed test metric exactly."
+    },
+    {
+      "name": "Compatible resume",
+      "status": "passed",
+      "detail": "All six completed runs are skipped, with checkpoint bytes unchanged."
+    },
+    {
+      "name": "Incompatible resume",
+      "status": "passed",
+      "detail": "Changed training settings are rejected without replacing checkpoints."
+    },
+    {
+      "name": "Checkpoint data integrity",
+      "status": "passed",
+      "detail": "Changed raw-file bytes are rejected even when the parsed graph is equivalent."
+    },
+    {
+      "name": "Delivered checkpoint preservation",
+      "status": "passed",
+      "detail": "All original 18 checkpoint hashes remain unchanged throughout testing."
+    }
+  ],
+  "supported_execution_verified": "CPU",
+  "cuda_execution": "not tested: no CUDA device",
+  "mps_execution": "not offered by this sparse implementation",
+  "formatted_course_report": "separate, not completed",
+  "published_source_link": "not published by this task"
+}

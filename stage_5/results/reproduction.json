@@ -1,0 +1,12 @@
+{
+  "status": "passed",
+  "dataset": "cora",
+  "variant": "baseline",
+  "seed": 42,
+  "epochs": 200,
+  "exact_weights": true,
+  "exact_history": true,
+  "exact_embeddings": true,
+  "exact_predictions": true,
+  "exact_metrics_excluding_elapsed_time": true
+}
