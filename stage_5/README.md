@@ -26,20 +26,24 @@ embeddings, predictions, and metrics exactly (excluding elapsed time). See
 
 ## Run
 
-Use Python 3.12 and a virtual environment. From this folder:
+With [uv](https://docs.astral.sh/uv/), no environment or install step is needed: the
+pinned dependencies and Python 3.12 are declared at the top of `stage5.py` and uv
+fetches them on first run. From this folder:
 
 ```bash
-python -m pip install -r requirements.txt
-python stage5.py --plots-only
+uv run stage5.py --plots-only
 ```
+
+Without uv, use Python 3.12 and a virtual environment (`python -m pip install -r requirements.txt`),
+then replace `uv run stage5.py` with `python stage5.py` in every command below.
 
 Plotting works directly from the submission ZIP. Training and checkpoint
 evaluation require the original data in the locations described in
 [data/ReadMe.txt](data/ReadMe.txt):
 
 ```bash
-python stage5.py --output-dir reproduced_results
-python stage5.py --checkpoint results/cora/baseline/seed_42/model.pt
+uv run stage5.py --output-dir reproduced_results
+uv run stage5.py --checkpoint results/cora/baseline/seed_42/model.pt
 ```
 
 Defaults: CPU, four threads, a maximum of 200 epochs, patience 50, hidden width

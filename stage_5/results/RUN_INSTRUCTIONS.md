@@ -1,13 +1,13 @@
 # Stage 5 run instructions
 
-Use Python 3.12 and install `requirements.txt`. Paths default to the directory
+Run with `uv run stage5.py ...` (dependencies and Python 3.12 are declared inside the script, so no environment is needed), or use Python 3.12 with `requirements.txt` and `python stage5.py ...`. Paths default to the directory
 containing `stage5.py`, so invocation from a different working directory works.
 CLI paths supplied explicitly are relative to your current working directory.
 
 ## Complete experiment
 
 ```bash
-python stage5.py --output-dir reproduced_results
+uv run stage5.py --output-dir reproduced_results
 ```
 
 This trains both variants on all three graphs with seeds 42, 43, and 44. Graph
@@ -17,7 +17,7 @@ Adam, and validation checkpoint selection. There is no minibatch sampling.
 ## Subsets and shorter smoke checks
 
 ```bash
-python stage5.py --datasets cora --variants baseline --seeds 42 --epochs 5 --patience 5 --output-dir smoke_results
+uv run stage5.py --datasets cora --variants baseline --seeds 42 --epochs 5 --patience 5 --output-dir smoke_results
 ```
 
 A smoke check verifies execution; its accuracy is not a replacement for the full
@@ -27,7 +27,7 @@ with different settings or partitions into one comparison.
 ## Resume and overwrite protection
 
 ```bash
-python stage5.py --output-dir reproduced_results --resume
+uv run stage5.py --output-dir reproduced_results --resume
 ```
 
 Resume skips completed runs only when the configuration, source hash, dataset
@@ -39,8 +39,8 @@ directory for new configurations or modified source.
 ## Data-free plots
 
 ```bash
-python stage5.py --plots-only
-python stage5.py --plots-only --datasets cora --variants baseline --seeds 42
+uv run stage5.py --plots-only
+uv run stage5.py --plots-only --datasets cora --variants baseline --seeds 42
 ```
 
 This reads checkpoints and regenerates summary CSVs and figures. A subset command
@@ -51,7 +51,7 @@ and embeddings remain inside the checkpoint files.
 ## Re-evaluate a saved model
 
 ```bash
-python stage5.py --checkpoint results/pubmed/baseline/seed_42/model.pt
+uv run stage5.py --checkpoint results/pubmed/baseline/seed_42/model.pt
 ```
 
 This needs the raw data. It restores the saved weights and split seed, verifies

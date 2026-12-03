@@ -1,3 +1,14 @@
+#!/usr/bin/env -S uv run --script
+# /// script
+# requires-python = "==3.12.*"
+# dependencies = [
+#     "numpy==1.26.4",
+#     "scipy==1.13.1",
+#     "scikit-learn==1.5.2",
+#     "torch==2.2.2",
+#     "matplotlib==3.10.9",
+# ]
+# ///
 """ECS 170 Stage 5: graph convolution, node embeddings, and classification.
 
 The starter template's five roles are consolidated as in Stages 3 and 4.
