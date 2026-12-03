@@ -391,5 +391,7 @@
       ],
       "best_epoch": 50
     }
-  }
+  },
+  "current_source_sha256": "c1609a114236ba9a9e8b75f2d4e8c0ed9afbb32683ff0a05ccfd400b7bd1d33d",
+  "source_note": "source_sha256 above is the original audited file (also embedded in the checkpoints). The shipped stage5.py differs only by the uv script header and the hash handling (source_sha256() ignores that header; the audited hash is accepted for --resume). current_source_sha256 is that function's value for the shipped file. Training, evaluation, and saving code are unchanged; checks were not re-run after the edit."
 }

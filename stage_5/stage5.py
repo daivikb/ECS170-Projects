@@ -110,6 +110,22 @@ def sha256(path):
         return hashlib.file_digest(stream, 'sha256').hexdigest()
 
 
+# Checkpoints made by earlier source versions that stay valid for --resume. The
+# 75300987... version differs from this file only by the uv script header and
+# this hash handling; training, evaluation, and saving code are unchanged.
+LEGACY_SOURCE_SHA256 = {'75300987329f268175897ab3c8c0ef0c047942e3a49eadea137848d7b689cbf4'}
+
+
+def source_sha256():
+    """Hash this file without its leading uv shebang and script-metadata header."""
+    lines = Path(__file__).read_bytes().split(b'\n')
+    if lines[0].startswith(b'#!'):
+        lines = lines[1:]
+    if lines[0] == b'# /// script':
+        lines = lines[lines.index(b'# ///') + 1:]
+    return hashlib.sha256(b'\n'.join(lines)).hexdigest()
+
+
 def write_json(path, value):
     path = Path(path)
     path.parent.mkdir(parents=True, exist_ok=True)
@@ -369,7 +385,7 @@ class Setting_Graph_Experiment(setting):
                        history=history, metrics=metrics, embeddings=embedding,
                        test_labels=graph['y'][graph['splits']['test']],
                        test_predictions=logits[graph['splits']['test']].argmax(1),
-                       source_sha256=sha256(__file__))
+                       source_sha256=source_sha256())
         self.result.save(payload)
         print(f"  selected epoch {best_epoch}; test accuracy={metrics['test']['accuracy']:.4f}", flush=True)
         return payload
@@ -384,7 +400,7 @@ def load_model(path, device='cpu'):
 
 def validate_resume(payload, config, graph):
     if (payload['config'] != config or payload['metadata'] != graph['metadata']
-            or payload['source_sha256'] != sha256(__file__)
+            or payload['source_sha256'] not in {source_sha256(), *LEGACY_SOURCE_SHA256}
             or any(not torch.equal(payload['splits'][key], graph['splits'][key]) for key in SPLITS)):
         raise ValueError('Existing checkpoint is incompatible with source, settings, data, or split')
 
@@ -535,7 +551,7 @@ def main():
         environment = dict(python=platform.python_version(), platform=platform.platform(),
                            torch=torch.__version__, numpy=np.__version__, scipy=scipy.__version__,
                            sklearn=sklearn.__version__, matplotlib=matplotlib.__version__,
-                           device=args.device, threads=args.threads, source_sha256=sha256(__file__))
+                           device=args.device, threads=args.threads, source_sha256=source_sha256())
     for name in args.datasets:
         if not args.plots_only:
             loader = Dataset_Loader(args.data_dir, name, args.split_seed)

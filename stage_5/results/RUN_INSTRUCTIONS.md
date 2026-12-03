@@ -30,7 +30,8 @@ with different settings or partitions into one comparison.
 uv run stage5.py --output-dir reproduced_results --resume
 ```
 
-Resume skips completed runs only when the configuration, source hash, dataset
+Resume skips completed runs only when the configuration, source hash (computed without the
+uv script header; the delivered checkpoints' hash is accepted), dataset
 metadata, file hashes, and split indices match. An interrupted run restarts from
 its seed; optimizer state is not saved for mid-epoch continuation. Existing
 checkpoints cannot be overwritten by a normal invocation. Use a different output
